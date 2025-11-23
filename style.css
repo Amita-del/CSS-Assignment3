@@ -1,0 +1,131 @@
+body{
+    background-color: grey;
+}
+.first{
+    border: 8px solid red;
+    width: 500px;
+    height: 160px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 10px 10px 1px purple;
+    margin-top: 5px;
+    text-shadow: 2px 1px 2px purple;
+    position: relative;
+    left: 30%;
+}
+.text{
+    text-align: center;
+    font-size: large;
+}
+.main1{
+    border: 10px solid green;
+    position: relative;
+    height: 800px;
+}
+.box1{
+    height: 220px;
+    width: 200px;
+    border: 8px solid red;
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 10px 10px 5px purple;
+    text-align: center;
+}
+.second{
+    color: purple;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 0px;
+    text-shadow: 2px 1px 2px purple;
+}
+.box2{
+    height: 220px;
+    width: 200px;
+    border: 8px solid red;
+    background-color: white;
+    border-radius: 10px;
+    position: absolute;
+    box-shadow: 10px 10px 5px purple;
+    text-align: center;
+    right: 0;
+    top: 0;
+}
+.box3{
+    height: 220px;
+    width: 200px;
+    padding: 20px;
+    position: absolute;
+    box-shadow: 10px 10px 5px purple;
+    background-color: white;
+    text-align: center;
+    margin-bottom: 160px;
+    bottom: 0;
+    border: 8px solid red;
+    border-radius: 10px;
+}
+.box4{
+    height: 220px;
+    width: 200px;
+    border: 8px solid red;
+    background-color: white;
+    border-radius: 10px;
+    position: absolute;
+    box-shadow: 10px 10px 5px purple;
+    text-align: center;
+    bottom: 0;
+    right: 0;
+    margin-bottom: 160px;
+}
+.footer{
+    width: 60%;
+    border: 8px solid purple;
+    margin: 10px auto;
+    background-color: green;
+}
+.footer,h3{
+    text-align: center;
+}
+.third{
+    text-align: center;
+}
+.fourth{
+    display: flex;
+    width: 100%;
+    margin: auto;
+    background-color: blue;
+}
+.fruits{
+    background-color: yellow;
+    padding: 0px 20px 20px 20px;
+    font-style: italic;
+    /* width: 380px; */
+    width: 50%;
+}
+.vegetables{
+    background-color: yellow;
+    padding: 0px 20px 20px 20px;
+    font-style: italic;
+    /* width: 380px; */
+    width: 50%;
+}
+.food-items{
+    background-color: yellow;
+    margin: 0px 15px 50px 15px;
+    font-style: italic;
+    padding-bottom: 3px;
+    text-align: center;
+}
+.offer-box{
+    background-color: green;
+    width: 400px;
+    display: flex;
+    border: 8px solid red;
+    box-shadow: 10px 10px 5px purple;
+    border-radius: 10px;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    top: 550px;
+    left: 460px;
+}
